@@ -4,4 +4,4 @@
 to receive an HDMI input signal and stream it to another device (eg. HDMI from a game console
 to a TV in another room) as a multicast. The hopes of the Project is to be able to stream up
 4 TV's.</p>
-<p>view the <ul>Project Diagram<ul> page for a visual decription.</p>
+<p>view the <b>Project Diagram<b> page for a visual decription.</p>

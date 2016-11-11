@@ -1,9 +1,9 @@
 <h1><center>Data Sheets</center></h1>
 <br>
 <p>Please add any relevant or useful doc's found to this page</p>
-<li>
 <center><b>Rasp Pi</b></center>
 <br>
+<li>
 <ln>BCM2835 ARM peripherals --<https://www.raspberrypi.org/wp-content/uploads/2012/02/BCM2835-ARM-Peripherals.pdf> 
 <br>
 <center><b>HDMI</b></center>

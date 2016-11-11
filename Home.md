@@ -1,5 +1,8 @@
 <h1>Welcome to the Streamer wiki!</h1>
 <br>
+<form method="post" action="https://github.com/RaspPiStream/Streamer/wiki/Project-Diagram">
+  <button type="submit">Diagram</button>
+</form>
 <br>
 <p>the Raspberry Pi streamer Project's aim is to configure a Raspberry Pi to be able
 to receive an HDMI input signal and stream it to another device (eg. HDMI from a game console

@@ -8,5 +8,7 @@
 <center><b>HDMI</b></center>
 <li>
 <ln>I2C ADV7604/11 Doc --<http://lxr.free-electrons.com/source/Documentation/devicetree/bindings/media/i2c/adv7604.txt?v=3.16>
+<br>
 <ln>I2C ADV7604/11/12 DOC --<http://lxr.free-electrons.com/source/Documentation/devicetree/bindings/media/i2c/adv7604.txt>
+<br>
 <ln> HDCP2.2 Splitter --<http://www.c-dis.net/media/3262/EP9162_DS_V01.pdf>

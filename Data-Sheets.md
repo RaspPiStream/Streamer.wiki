@@ -2,4 +2,4 @@
 <br>
 <p>Please add any relevant of useful doc's found to this page</p>
 <li>
-<ln>BCM2835 ARM peripherals --<https://github.com/RaspPiStream/Streamer/wiki/Project-Diagram> 
+<ln>BCM2835 ARM peripherals --<https://www.raspberrypi.org/wp-content/uploads/2012/02/BCM2835-ARM-Peripherals.pdf> 

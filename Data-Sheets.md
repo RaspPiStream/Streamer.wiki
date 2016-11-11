@@ -1,6 +1,6 @@
 <h1><center>Data Sheets</center></h1>
 <br>
-<p>Please add any relevant of useful doc's found to this page</p>
+<p>Please add any relevant or useful doc's found to this page</p>
 <li>
 <center><b>Rasp Pi</b></center>
 <br>

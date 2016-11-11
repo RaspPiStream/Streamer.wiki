@@ -1,6 +1,6 @@
 <h1>Welcome to the Streamer wiki!</h1>
 <br>
-<form method="post" action="https://github.com/RaspPiStream/Streamer/wiki/Project-Diagram">
+<form method="get" action="https://github.com/RaspPiStream/Streamer/wiki/Project-Diagram">
   <button type="submit">Diagram</button>
 </form>
 <br>
